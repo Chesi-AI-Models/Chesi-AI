@@ -1,3 +1,5 @@
+[简体中文](README.md) · [繁體中文](README.zh-TW.md) · [English](README.en.md)
+
 # Chesi AI（澈思）
 
 **从零训练的中文人格化多模态小模型** · 自训 tokenizer · 自训基座 · Apache-2.0
@@ -36,7 +38,7 @@
 | 可复现性 | **bitwise 完全一致** | 同种子两次运行，逐步损失逐位相同 |
 | 收敛趋势 | 首尾 **2.6436 → 1.3732**（降幅 48.1%） | 14 个窗口中仅 2 次回升，落在收敛噪声地板上 |
 
-![Stage-1 训练损失曲线](docs/stage1_loss_curve.svg)
+![Stage-1 训练损失曲线](docs/stage1_loss_curve.zh-CN.svg)
 
 > **权重下载**：本模型的完整权重（safetensors，54.5 MB）+ tokenizer + 训练历史已发布到
 > [HuggingFace · Chesi-AI-Models/Chesi-AI-stage1](https://huggingface.co/Chesi-AI-Models/Chesi-AI-stage1)。

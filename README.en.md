@@ -1,3 +1,5 @@
+[简体中文](README.md) · [繁體中文](README.zh-TW.md) · [English](README.en.md)
+
 # Chesi AI（澈思）
 
 **A Chinese-personality multimodal small model, trained from scratch.**
@@ -23,7 +25,9 @@ then "whose model is this?" can never be answered honestly. We chose the slower 
 
 ## Stage-1: trained and verified (measured 2026-10-23)
 
-One complete full run of the first tier (13.6M-parameter scale), measured numbers:/n/n> ℹ️ This tier trains on **English reasoning corpora** (OpenThoughts3 + SmallThoughts, see below).
+One complete full run of the first tier (13.6M-parameter scale), measured numbers:
+
+> ℹ️ This tier trains on **English reasoning corpora** (OpenThoughts3 + SmallThoughts, see below).
 > The Chinese base corpus belongs to Stage-2.
 
 | Metric | Measured | Basis / criterion |
