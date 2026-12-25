@@ -9,9 +9,8 @@ Own tokenizer · Own base model · Apache-2.0
 > training data. Code, corpus admission criteria and training logs are all open.
 
 **Weights are published** → [![HuggingFace](https://img.shields.io/badge/%F0%9F%A4%97%20HuggingFace-Chesi--AI--stage1-ffd21e)](https://huggingface.co/Chesi-AI-Models/Chesi-AI-stage1)
-
-
 **New: the Chinese base model Chesi-0.65B-Base is published** (678,218,752 params · 32 layers · one Ascend 910B · 190,833 steps · base model only, no SFT) → [model card](models/Chesi-0.65B/README.md) · [Hugging Face](https://huggingface.co/GanLin-AI-Models/Chesi-0.65B-Base) · [Release](https://github.com/Chesi-AI-Models/Chesi-AI/releases/tag/chesi-0.65b-base-20261225)
+
 
 ---
 
