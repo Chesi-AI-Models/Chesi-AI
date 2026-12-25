@@ -1,0 +1,66 @@
+{
+ "step": 190833,
+ "stop_reason": "step_limit",
+ "params": 678218752,
+ "optimizer": "torch.optim.AdamW(fp32)",
+ "corpus": "/tmp/dataset/chesi-corpus-packed-v1",
+ "out_dir": "/tmp/output",
+ "losses_tail": [
+  2.9551310539245605,
+  2.722888469696045,
+  3.0455052852630615,
+  3.0944066047668457,
+  2.675708770751953,
+  2.7925448417663574,
+  2.935318946838379,
+  2.8754968643188477,
+  3.004293441772461,
+  2.9415597915649414,
+  2.9347968101501465,
+  2.991865873336792,
+  2.812601327896118,
+  2.7895805835723877,
+  2.8418405055999756,
+  3.0400679111480713,
+  2.8882877826690674,
+  2.8740451335906982,
+  2.96176815032959,
+  2.9631571769714355
+ ],
+ "args": {
+  "steps": 190833,
+  "batch": 16,
+  "accum": 1,
+  "seq": 4096,
+  "lr": 0.0006,
+  "warmup": 200,
+  "chunk": 1024,
+  "corpus": "",
+  "out": "",
+  "resume": "auto",
+  "ckpt_every": 800,
+  "keep_ckpt": 5,
+  "upload_every": 2000,
+  "no_8bit": false,
+  "no_save": false,
+  "seed": 1234,
+  "selfcheck": false,
+  "_platform": {
+   "grampus_code_url": "s3:///grampus/system_code/",
+   "model_url": "s3:///urchin2/f6d390ca-7e42-46f1-99d4-6a30a64cf375/",
+   "multi_data_url": "[{\"dataset_url\":\"s3:///urchin2/06383eab-94d4-4f24-b393-bd2dba777bde/\",\"dataset_name\":\"chesi-corpus-packed-v1\",\"containerPath\":\"/cache/dataset/chesi-corpus-packed-v1\",\"readOnly\":true,\"isNeedUnzip\":false,\"sizeLimit\":0}]",
+   "pretrain_url": "[]",
+   "boot_file": "train_cloud.py",
+   "code_name": "chesi-065b-pretrain",
+   "code_url": "s3:///urchin2/7648fcb1-75dc-4cd5-bd51-2fb2d3d8613d//master.zip",
+   "grampus_code_file_name": "pre_and_suf.py"
+  },
+  "_mounts": [
+   [
+    "平台 multi_data_url[chesi-corpus-packed-v1]",
+    "/cache/dataset/chesi-corpus-packed-v1"
+   ]
+  ]
+ },
+ "minutes": 11999.92958401839
+}
